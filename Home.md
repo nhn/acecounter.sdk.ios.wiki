@@ -1,1 +1,20 @@
-Welcome to the acecounter.sdk.ios wiki!
+- ACE Counter 분석시스템으로 로그 전송을 목적으로 하는 SDK 입니다.
+
+## 사용 가능 환경
+
+- swift/objective-c
+  - objective-c를 기반으로 작성된 Static Framework
+  - swift 개발환경에서도 import 해서 사용 가능
+    - [framework import 하기](./API-초기화#framework-import-하기)
+- 네트워크 연결 필수(오프라인 사용 불가)
+- Deployment Target 8.0 이상
+- SDK는 universal 빌드로 fat file로 제공됩니다.
+  - 앱 배포시 x86_64, i386 아키텍처를 제거하는 run script를 사용해야합니다.
+  - [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-universal-build로-fat-file-형태로-제공됩니다)
+
+## 방화벽 설정(필수)
+
+- 다음 도메인에 대해 양방향 통신이 가능해야 합니다.
+  - https://policy.acecounter.com
+  - https://mbr.acecounter.com:10001
+  - https://dnt.acecounter.com
