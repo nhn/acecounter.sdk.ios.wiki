@@ -3,7 +3,7 @@
 ## 사용 가능 환경
 
 - swift/objective-c
-  - objective-c를 기반으로 작성된 Static Framework
+  - objective-c를 기반으로 작성된 `Static Framework`
   - swift 개발환경에서도 import 해서 사용 가능
     - [framework import 하기](./API-초기화#framework-import-하기)
 - 네트워크 연결 필수(오프라인 사용 불가)
