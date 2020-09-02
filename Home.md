@@ -8,6 +8,8 @@
     - [framework import 하기](./API-초기화#framework-import-하기)
 - 네트워크 연결 필수(오프라인 사용 불가)
 - Deployment Target 8.0 이상
+- SKAdNetwork 리포팅을 위한 연동
+  - 미지원
 - SDK는 universal 빌드로 fat file로 제공됩니다.
   - 앱 배포시 x86_64, i386 아키텍처를 제거하는 run script를 사용해야합니다.
   - [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-universal-build로-fat-file-형태로-제공됩니다)
