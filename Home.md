@@ -8,6 +8,7 @@
     - [framework import 하기](./API-초기화#framework-import-하기)
 - 네트워크 연결 필수(오프라인 사용 불가)
 - Deployment Target 8.0 이상
+- bitcode no 로 제공
 - SKAdNetwork 리포팅을 위한 연동
   - 미지원
 - SDK는 universal 빌드로 fat file로 제공됩니다.
