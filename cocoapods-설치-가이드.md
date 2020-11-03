@@ -41,7 +41,7 @@ target 'testCocoapods_objc' do
   use_frameworks!
 
   # Pods for testCocoapods_objc
-pod 'AceAnalytics', '2.1.14'
+pod 'AceAnalytics', '>=2.1.14'
 
   target 'testCocoapods_objcTests' do
     inherit! :search_paths
