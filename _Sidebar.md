@@ -13,6 +13,7 @@
 - [배포 내역](./배포-내역)
 - [FAQ](./FAQ)
 - [마이그레이션 가이드](./마이그레이션-가이드)
+- [앱이 수집하는 개인정보 가이드](./앱이-수집하는-개인정보)
 - [WEB SDK](https://github.com/nhn/acecounter.sdk.web/wiki)
 - [open source license](./open-source-license)
 
