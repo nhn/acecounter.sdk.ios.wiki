@@ -44,6 +44,15 @@
 
 ---
 
+## Cocoapods 를 이용한 설치 후에 import 과정에 file not found 오류가 발생하는 경우
+
+1. **TARGETS** > **App** > **Build Settings** 화면으로 이동합니다.
+2. **Search Paths** > **User Header Search Paths** 에 **Pods** 를 아래 그림과 같이 추가하고 **recusive** 로 지정합니다.
+
+![cocoapods_recursive](./assets/cocoapods_recursive.png)
+
+---
+
 ## SDK를 설치하고 앱 배포 또는 validate 검사시 x86_64, i386 오류가 납니다.
 
 - ACE iOS SDK는 앱 배포 또는 아이폰에 빌드시 추가작업이 필요합니다.

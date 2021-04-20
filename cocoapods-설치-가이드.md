@@ -15,7 +15,7 @@ $ pod init
 - `platform :ios, '14.0'` 이 활성화 되어 있지 않을 경우 `1.3.20` 이 설치될수 있으니 주의 바랍니다.
 
 ```
-pod 'AceAnalytics', '>=2.1.14'
+pod 'AceAnalytics', '>=2.2.11'
 ```
 
 4. 터미널 창에서 프로젝트 루트 디렉터리의 다음 명령을 실행합니다.
@@ -41,7 +41,7 @@ target 'testCocoapods_objc' do
   use_frameworks!
 
   # Pods for testCocoapods_objc
-pod 'AceAnalytics', '>=2.1.14'
+pod 'AceAnalytics', '>=2.2.11'
 
   target 'testCocoapods_objcTests' do
     inherit! :search_paths
@@ -54,3 +54,7 @@ pod 'AceAnalytics', '>=2.1.14'
 
 end
 ```
+
+---
+
+[Cocoapods 를 이용한 설치 후에 import 과정에 file not found 오류가 발생하는 경우](./FAQ#cocoapods-를-이용한-설치-후에-import-과정에-file-not-found-오류가-발생하는-경우)

@@ -7,13 +7,19 @@
   - swift 개발환경에서도 import 해서 사용 가능
     - [framework import 하기](./API-초기화#framework-import-하기)
 - 네트워크 연결 필수(오프라인 사용 불가)
-- Deployment Target 8.0 이상
-- bitcode no 로 제공
+- iOS Deployment Target 14.4
+- bitcode **no** 로 제공
 - SKAdNetwork 리포팅을 위한 연동
   - 미지원
-- SDK는 universal 빌드로 fat file로 제공됩니다.
+- SDK는 universal 빌드를 이용해 fat file 형태로 제공됩니다.
   - 앱 배포시 x86_64, i386 아키텍처를 제거하는 run script를 사용해야합니다.
-  - [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-universal-build로-fat-file-형태로-제공됩니다)
+  - [ACE iOS SDK는 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-fat-file-형태로-제공됩니다)
+
+## 필수 iOS framework
+
+- AdSupport.framework
+- AppTrackingTransparency.framework
+  - 광고 식별자를 얻기 위해 사용
 
 ## 방화벽 설정(필수)
 

@@ -6,4 +6,4 @@
 
 ## SDK 다운로드
 
-- github의 releases 에서 [2.1.14_hotfix_rev01 다운로드](https://github.com/nhn/acecounter.sdk.ios/releases)
+- github의 releases 에서 [2.2.11 다운로드](https://github.com/nhn/acecounter.sdk.ios/releases)

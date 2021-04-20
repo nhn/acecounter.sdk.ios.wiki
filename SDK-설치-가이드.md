@@ -1,33 +1,46 @@
 # 구성
 
 - [SDK 설치 방법](./SDK-설치-가이드#sdk-설치-방법)
-- [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-universal-build로-fat-file-형태로-제공됩니다)
+- [ACE iOS SDK는 fat file 형태로 제공됩니다.](./SDK-설치-가이드#ace-ios-sdk는-fat-file-형태로-제공됩니다)
 
 ---
 
 ## SDK 설치 방법
 
-- 다음 2가지 방법중 앱 개발 환경에 적합한 방법을 사용해 설치
+- 다음 3가지 방법중 앱 개발 환경에 적합한 방법을 사용해 설치
 - 설치 후 정상적으로 앱 빌드가 되는지 확인합니다.
 
 1. [cocoapods 를 이용한 설치](./cocoapods-설치-가이드)
-2. 수동 설치
+2. [Swift Packages](https://developer.apple.com/documentation/swift_packages) 기능을 이용한 설치
 
-- Framework 추가하기 (Xcode>프로젝트파일> AceTM-x.y.z.framework Drag&Drop)
+![swift_packages_1](./assets/swift_packages_1.png)
 
-![README1](./assets/README1.png)
+- `https://github.com/nhn/acecounter.sdk.ios` 입력
 
-- Link Binary With Libraries 연결 확인
+![swift_packages_2](./assets/swift_packages_2.png)
+![swift_packages_3](./assets/swift_packages_3.png)
+![swift_packages_4](./assets/swift_packages_4.png)
+![swift_packages_5](./assets/swift_packages_5.png)
 
-![Link Binary With Libraries](./assets/link_binary_with_libraries.png)
+3. 수동 설치
+
+- Framework 추가하기 (Xcode>프로젝트파일> ACE.xcframework) 드레그앤 드랍
+
+![manual_add_1](./assets/manual_add_1.png)
+
+![manual_add_2](./assets/manual_add_2.png)
+
+- Frameworks, Libraries, and Embedded Content 확인
+
+![manual_add_3](./assets/manual_add_3.png)
 
 ---
 
-## ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.
+## ACE iOS SDK는 fat file 형태로 제공됩니다.
 
-- Universal Build로 아래와 같이 모든 아키텍쳐가 포함된 파일이므로 앱 스트어 배포시에는 x86_64, i386 아키텍처를 제거해서 배포해야합니다.
+- 아래와 같이 모든 아키텍쳐가 포함된 파일이므로 앱 스트어 배포시에는 x86_64, i386 아키텍처를 제거해서 배포해야합니다.
 
-  - `Architectures in the fat file: AceTM are: armv7 i386 x86_64 arm64`
+  - `Architectures in the fat file: ACE are: armv7 i386 x86_64 arm64`
 
 - Build Phases > + 버튼 눌러서 Run Script 추가
 
