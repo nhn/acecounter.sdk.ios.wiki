@@ -12,10 +12,8 @@ $ pod init
 
 3. 다음을 Podfile에 추가합니다.
 
-- `platform :ios, '14.0'` 이 활성화 되어 있지 않을 경우 `1.3.20` 이 설치될수 있으니 주의 바랍니다.
-
-```
-pod 'AceAnalytics', '>=2.2.11'
+```bash
+pod 'AceAnalytics', '>=2.4.1'
 ```
 
 4. 터미널 창에서 프로젝트 루트 디렉터리의 다음 명령을 실행합니다.
@@ -41,7 +39,7 @@ target 'testCocoapods_objc' do
   use_frameworks!
 
   # Pods for testCocoapods_objc
-pod 'AceAnalytics', '>=2.2.11'
+  pod 'AceAnalytics', '>=2.4.1'
 
   target 'testCocoapods_objcTests' do
     inherit! :search_paths

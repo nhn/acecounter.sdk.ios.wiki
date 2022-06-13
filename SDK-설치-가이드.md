@@ -14,10 +14,9 @@
 2. [Swift Packages](https://developer.apple.com/documentation/swift_packages) 기능을 이용한 설치
 
 ![swift_packages_1](./assets/swift_packages_1.png)
+![swift_packages_2](./assets/swift_packages_2.png)
 
 - `https://github.com/nhn/acecounter.sdk.ios` 입력
-
-![swift_packages_2](./assets/swift_packages_2.png)
 ![swift_packages_3](./assets/swift_packages_3.png)
 ![swift_packages_4](./assets/swift_packages_4.png)
 ![swift_packages_5](./assets/swift_packages_5.png)

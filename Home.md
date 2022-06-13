@@ -7,7 +7,7 @@
   - swift 개발환경에서도 import 해서 사용 가능
     - [framework import 하기](./API-초기화#framework-import-하기)
 - 네트워크 연결 필수(오프라인 사용 불가)
-- iOS Deployment Target 14.4
+- iOS Deployment Target 14.5
 - bitcode **no** 로 제공
 - SKAdNetwork 리포팅을 위한 연동
   - 미지원
