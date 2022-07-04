@@ -9,6 +9,9 @@
 # IDFA 설정([ATT framework](https://developer.apple.com/documentation/apptrackingtransparency?language=objc) 사용)
 
 - [애플 공식 ATT 가이드](https://developer.apple.com/kr/app-store/user-privacy-and-data-use/)에 따라 2021년초 부터는 ATT(AppTrackingTransparency)를 적용해야합니다.
+- 수동으로 설정하는 경우
+  1. 앱이 시작된 후 사용자가 광고 ID를 제한할 수 있으므로 앱에서 ID 값을 확인해야 할 때마다 수동으로 설정해야합니다.
+      - SDK 내부에서는 초기화시 1회만 얻습니다.
 - 간단한 ATT 적용 가이드
 
 1. [필수 iOS framework](./home#필수-ios-framework) 에서와 같이 IDFA를 얻는데 필요한 프레임워크를 추가합니다.
