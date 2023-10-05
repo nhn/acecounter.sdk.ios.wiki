@@ -1,4 +1,4 @@
-항상 최신 버전에 연결하려면 SDK를 다운로드해 수동 설치하는 방법 보다는 cocoaPods를 이용해 ACE Counter iOS SDK(AceAnalytics)에 연결하세요.
+항상 최신 버전에 연결하려면 SDK를 다운로드해 수동 설치하는 방법 보다는 cocoaPods를 이용해 에이스카운터 iOS SDK(AceAnalytics)에 연동하세요.
 
 1. 터미널 창에서 프로젝트 폴더로 이동합니다.
 2. [AceAnalytics](https://cocoapods.org/pods/AceAnalytics) Pod를 설치하기 전에 시스템에 [CocoaPods](https://cocoapods.org/) 젬을 설치해야 합니다.
@@ -13,7 +13,7 @@ $ pod init
 3. 다음을 Podfile에 추가합니다.
 
 ```bash
-pod 'AceAnalytics', '>=2.4.1'
+pod 'AceAnalytics', '>=2.8.1'
 ```
 
 4. 터미널 창에서 프로젝트 루트 디렉터리의 다음 명령을 실행합니다.
@@ -39,7 +39,7 @@ target 'testCocoapods_objc' do
   use_frameworks!
 
   # Pods for testCocoapods_objc
-  pod 'AceAnalytics', '>=2.4.1'
+  pod 'AceAnalytics', '>=2.8.1'
 
   target 'testCocoapods_objcTests' do
     inherit! :search_paths

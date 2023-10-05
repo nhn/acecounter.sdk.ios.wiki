@@ -3,6 +3,7 @@
 - [framework import 하기](./API-초기화#framework-import-%ED%95%98%EA%B8%B0)
 - [SDK 초기화 하기](./API-초기화#sdk-초기화-하기)
 - API 가이드
+  - [BuilderForOne](./API-초기화#builderforone)
   - [+ (void)configure:](./API-초기화#-voidconfigure)
   - [+ (void)configureWithCallback:completed:failed:](./API-초기화#-voidconfigurewithcallbackcompletedfailed)
 
@@ -24,7 +25,7 @@ import ACE.ACSDK
 
 # SDK 초기화 하기
 
-- SDK 를 ACE Counter 에서 할당 받은 gcode 로 초기화하고 로그전송을 위한 사전 작업을 처리
+- SDK 를 에이스카운터에서 할당 받은 gcode 로 초기화하고 로그전송을 위한 사전 작업을 처리
 - `YOUR_ACECOUNTER_GCODE` 는 [에이스카운터](https://www.acecounter.com)에서 **iOS 모바일 앱 서비스로 할당 받은 GCODE를** 사용하셔야 합니다.
   - Web, 안드로이드의 GCODE와 혼용하시면 옳바른 분석이 되지 않습니다.
 
@@ -52,6 +53,57 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 # API 가이드
 
+### BuilderForOne
+
+- SDK 초기화시 필수, 선택 기능 설정
+
+### 메서드
+
+```objectivec
+        - (instancetype _Nonnull)init:(NSString * _Nullable)key
+                  enablePrivacyPolicy:(BOOL)enablePrivacyPolicy
+                              isDebug:(BOOL)isDebug
+disableToCollectAdvertisingIdentifier:(BOOL)disableToCollectAdvertisingIdentifier;
+```
+
+### 매개변수
+
+- key: 에이스카운터에서 할당받은 gcode 로 초기화 합니다.(필수)
+- enablePrivacyPolicy: default 로 `false` 입니다. (선택)
+  - `true` 일 경우, [로그인/회원가입/탈퇴](./로그인-관련) API 이용시 USER ID를 `undefined_member` 문구로 대체해 NHN DATA 에이스카운터 서버로 전송합니다.
+  - `false` 일 경우, `ACParams` 객체의 `userId` 프로퍼티에 대입한 문자열을 NHN DATA 에이스카운터 서버로 전송합니다.
+- isDebug: default 로 `true` 입니다. (선택)
+  - `true` 일 경우, SDK API 를 사용하면서 debug 목적의 NHN DATA 에이스카운터 서버로 전송하는 URL 등의 로그를 xcode console 에 표시합니다.
+  - `false` 일 경우, SDK API 를 사용하면서 최소한의 로그를 xcode console 에 표시합니다.
+- disableToCollectAdvertisingIdentifier: default 로 `false` 입니다. (선택)
+  - `true` 일 경우, SDK 내부에서 광고식별자 코드를 실행하지 않습니다.
+    - [+ (void)setAdvertisingIdentifier:isAdvertisingTrackingEnabled:](./광고식별자-관련#-voidsetadvertisingidentifierisadvertisingtrackingenabled) API 로 앱개발자가 수동으로 설정해주기 주기전까지 수집 비허용, 식별코드는 `00000000-0000-0000-0000-000000000000` 으로 간주합니다.
+  - `false` 일 경우, SDK 초기화시 1회 광고식별자 코드를 실행합니다.
+    - ATT(AppTrackingTransparency) 팝업이 발생될 수 있습니다.
+
+![sample_of_att](./assets/sample_of_att.png)
+
+### 예제코드
+
+```swift
+// in swift
+let configuration = AceConfiguration(builderForOne:
+                                      BuilderForOne("YOUR_ACECOUNTER_GCODE",
+                                                    enablePrivacyPolicy: false,
+                                                    isDebug: true,
+                                                    disableToCollectAdvertisingIdentifier:false))
+ACSDK.configure(configuration)
+```
+
+```objectivec
+// in objc
+BuilderForOne *buildforOne = [[BuilderForOne alloc] init:@"YOUR_ACECOUNTER_GCODE"
+                                     enablePrivacyPolicy:NO
+                                                 isDebug:YES
+                   disableToCollectAdvertisingIdentifier:NO];
+AceConfiguration *configuration = [[AceConfiguration alloc] initWithBuilderForOne:buildforOne];
+```
+
 ## + (void)configure:
 
 - SDK 초기화
@@ -64,7 +116,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 ### 매개변수
 
-- config: ACE Counter 에서 할당받은 gcode 로 초기화 합니다.(필수)
+- config: 에이스카운터에서 할당받은 gcode 로 초기화 합니다.(필수)
 
 ### 예제코드
 
@@ -95,7 +147,7 @@ AceConfiguration *configuration = [[AceConfiguration alloc] initWithBuilderForOn
 
 ### 매개변수
 
-- config: ACE Counter 에서 할당받은 gcode 로 초기화 합니다.(필수)
+- config: 에이스카운터에서 할당받은 gcode 로 초기화 합니다.(필수)
 - completed: SDK 초기화 성공시 callback 호출, results 파라미터에 성공과 과련된 정보 포함 (선택, nil 가능)
 - failed: SDK 초기화 실패시 callback 호출, results 파라미터에 실패와 과련된 정보 포함 (선택, nil 가능)
 

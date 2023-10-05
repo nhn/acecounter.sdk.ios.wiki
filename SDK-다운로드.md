@@ -6,4 +6,4 @@
 
 ## SDK 다운로드
 
-- github의 releases 에서 [2.4.1 다운로드](https://github.com/nhn/acecounter.sdk.ios/archive/refs/tags/2.4.1.tar.gz)
+- github의 releases 에서 [2.8.1 다운로드](https://github.com/nhn/acecounter.sdk.ios/archive/refs/tags/2.8.1.tar.gz)
