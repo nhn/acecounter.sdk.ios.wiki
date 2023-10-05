@@ -13,7 +13,7 @@ $ pod init
 3. 다음을 Podfile에 추가합니다.
 
 ```bash
-pod 'AceAnalytics', '>=2.8.1'
+pod 'AceAnalytics', '~>2.8'
 ```
 
 4. 터미널 창에서 프로젝트 루트 디렉터리의 다음 명령을 실행합니다.
@@ -39,7 +39,7 @@ target 'testCocoapods_objc' do
   use_frameworks!
 
   # Pods for testCocoapods_objc
-  pod 'AceAnalytics', '>=2.8.1'
+  pod 'AceAnalytics', '~>2.8'
 
   target 'testCocoapods_objcTests' do
     inherit! :search_paths
